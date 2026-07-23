@@ -11,7 +11,7 @@
 ## 📽️ Video Demo Practicum
 
 Proses *coding* dari awal hingga demo pengujian aplikasi dapat disaksikan pada link berikut:
-👉 **[Watch Demo Video on YouTube](https://youtu.be/3tvybMLQ2Cg)** *(by Duiris Putra - NIM: 123240021)*
+👉 **[Watch Demo Video on YouTube](https://youtu.be/3tvybMLQ2Cg)** *(by Dwirizki Adithya Putra - NIM: 123240021)*
 
 ---
 
